@@ -1,0 +1,1 @@
+This is an portable and easy to use FM radio receiver and can be easily combined to other larger audio system. Also we can see that this system has the high potential to be further modified and to add more new functions in it in the future such as the memory, the AM radio receiver function etc. So in the future, this system also can be used as a basic audio developing platform. 
