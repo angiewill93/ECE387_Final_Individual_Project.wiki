@@ -36,6 +36,8 @@ Meanwhile, I use the 1602 LCD screen to show the adjusted frequency which also l
     }
 
 
+Reference website: _http://aguegu.net/?p=1137_
+
 
 
     
