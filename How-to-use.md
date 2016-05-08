@@ -1,0 +1,3 @@
+![](http://3.bp.blogspot.com/-bt4fp0ELBuc/Vjfy7-RxKGI/AAAAAAAAESE/ZMgp53UqzcQ/s1600/Circuito-Arduino-Modulo-FM-TEA5767.png)
+
+When the system is set up, users can simply change the different channels by adjusting the potentialmeter by hand. They can see the frequency of the current channel through the LCD screen and listen to the broadcasting from one external power speaker attached to the TEA5767 module. 
